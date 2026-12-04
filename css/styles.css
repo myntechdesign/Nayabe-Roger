@@ -567,7 +567,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wid
 
 /* ===== 8. CORRECCIONES PARA CELULAR ===== */
 /* Nombres de la portada: grupos que no se parten */
-.nl{display:inline-block;white-space:nowrap}
+.nl{display:block;white-space:nowrap}
 #names{text-wrap:balance}
 
 /* Banner (video 1) en celular: rectángulo horizontal, sin franjas negras.
@@ -623,6 +623,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' wid
 .vcol span{width:84px;height:44px;border-radius:44px;border:2px solid var(--dark)}
 .vcol .c1{background:#fff}
 .vcol .c2{background:#7b1f2e}
+.vcol .c3{background:#D8C3A5}
 
 
 /* ===== 11. UNA SOLA FUENTE (MonteCarlo) PARA NOMBRES, INICIALES Y TÍTULOS ===== */

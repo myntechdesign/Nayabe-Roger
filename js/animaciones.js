@@ -25,12 +25,11 @@ for (var i = 0; i < 20; i++) {
 
 /* --- Portada: cada letra de los nombres entra por separado --- */
 var n = document.getElementById('names'), t = n.textContent; n.innerHTML = '';
-/* Se divide en dos grupos ("Nayabe &" y "Roger"): en el celular quedan en dos líneas y nunca se corta una palabra */
-var cut = t.lastIndexOf(' ');
-[t.slice(0, cut), t.slice(cut + 1)].forEach(function (parte, k) {
+/* Se divide en tres líneas centradas: "Nayabe", "y" (al centro, entre los nombres) y "Roger" */
+t.split(' ').forEach(function (parte) {
   var g = document.createElement('span'); g.className = 'nl';
-  parte.split('').forEach(function (c) { var e = document.createElement('span'); e.className = 'ch'; e.innerHTML = c == ' ' ? '&nbsp;' : c; g.appendChild(e); });
-  n.appendChild(g); if (k == 0) n.appendChild(document.createTextNode(' '));
+  parte.split('').forEach(function (c) { var e = document.createElement('span'); e.className = 'ch'; e.innerHTML = c; g.appendChild(e); });
+  n.appendChild(g);
 });
 var ln = document.getElementById('ln'), L = ln.getTotalLength(); ln.style.strokeDasharray = L; ln.style.strokeDashoffset = L;
 gsap.timeline({ defaults: { ease: 'power3.out' } })
